@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Segredos do Paraná</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="tela-inicial" class="tela">
+    <img src="imagens/capa.jpg" alt="Parque Vila Velha">
+    <h1>Segredos do Paraná</h1>
+    <p>Uma jornada misteriosa pelas belezas naturais do estado.</p>
+    <button onclick="iniciarAventura()">Iniciar</button>
+  </div>
+
+  <div id="tela1" class="tela escondido">
+    <img src="imagens/vila-velha.jpg" alt="Vila Velha">
+    <p>Você começa sua jornada no Parque Estadual de Vila Velha, explorando formações rochosas em busca da primeira pista.</p>
+    <button onclick="mostrarTela('tela2')">Procurar a pista</button>
+    <button onclick="mostrarTela('telaFinal')">Desistir e voltar para casa</button>
+  </div>
+
+  <div id="tela2" class="tela escondido">
+    <img src="imagens/serra-do-mar.jpg" alt="Serra do Mar">
+    <p>Você encontra uma inscrição que indica que a próxima pista está na Serra do Mar.</p>
+    <button onclick="mostrarTela('tela3')">Seguir para a Serra do Mar</button>
+  </div>
+
+  <div id="tela3" class="tela escondido">
+    <p>Na Serra do Mar, você encontra um rio bifurcado.</p>
+    <button onclick="mostrarTela('telaDireita')">Seguir pelo rio à direita</button>
+    <button onclick="mostrarTela('telaEsquerda')">Seguir pelo rio à esquerda</button>
+  </div>
+
+  <div id="telaDireita" class="tela escondido">
+    <p>O rio à direita termina em uma área pantanosa. Nada da cidade perdida.</p>
+    <button onclick="mostrarTela('telaEsquerda')">Retornar e tentar o outro rio</button>
+  </div>
+
+  <div id="telaEsquerda" class="tela escondido">
+    <img src="imagens/cachoeira.jpg" alt="Cachoeira escondida">
+    <p>Você encontra a cachoeira escondida e inscrições que levam à cidade perdida.</p>
+    <button onclick="mostrarTela('telaFinal')">Explorar a cidade perdida</button>
+  </div>
+
+  <div id="telaFinal" class="tela escondido">
+    <h2>Fim da Jornada</h2>
+    <p>Você desvendou os segredos do Paraná e encontrou a cidade escondida!</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
